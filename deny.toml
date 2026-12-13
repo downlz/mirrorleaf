@@ -22,9 +22,9 @@ targets = [
 # Defaults: known vulnerabilities and unmaintained crates fail the check. Each
 # exception names the crate that pulls it in, so it can be revisited.
 ignore = [
-    { id = "RUSTSEC-2024-0436", reason = "paste is unmaintained, not vulnerable: a compile-time macro used by netlink-packet-core through Iroh's netwatch" },
     { id = "RUSTSEC-2026-0215", reason = "smallstr is unmaintained, not vulnerable: used inside yrs" },
-    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained, not vulnerable (no fixed release exists): used by iroh-blobs, by tokio-rustls-acme through iroh-relay, and by wmi through Iroh's netwatch on Windows; drop when Iroh moves off it" },
+    { id = "RUSTSEC-2026-0594", reason = "cookie 0.18.2's private (encrypted) cookies can repeat nonces after fork(). cookie comes in through tauri and tauri-runtime with default features only: the private-cookie code isn't compiled (no aes-gcm in the tree), and the app never forks. Remove when cookie 0.18.3 (23 Nov 2026) passes the 7-day rule, from 30 Nov 2026" },
+    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained, not vulnerable (no fixed release exists): used by iroh-blobs, by Iroh's netwatch (0.20, Iroh 1.5) and by wmi through netwatch on Windows; drop when Iroh moves off it" },
     { id = "RUSTSEC-2024-0370", reason = "proc-macro-error is unmaintained, not vulnerable: a compile-time macro used by genawaiter through iroh-blobs and bao-tree" },
     { id = "RUSTSEC-2026-0370", reason = "zvariant is unmaintained as a separate crate (merged into zbus), not vulnerable: used by zbus, the Linux D-Bus code of tauri-plugin-single-instance (M5)" },
     { id = "RUSTSEC-2026-0371", reason = "zbus_names is unmaintained as a separate crate (merged into zbus), not vulnerable: used by zbus, the Linux D-Bus code of tauri-plugin-single-instance (M5)" },

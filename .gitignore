@@ -40,3 +40,15 @@ docs/phase1-implementation-plan.md
 # Push-to-wake matrix results (tools/push-matrix.py); summaries go in docs/tests.
 tools/push-matrix-results/
 CLAUDE.md
+# Added by code-review-graph
+.code-review-graph/
+.mcp.json
+CLAUDE.md
+CLAUDE.md
+.claude/settings.json
+.claude/skills/explore-codebase/SKILL.md
+.claude/skills/refactor-safely/SKILL.md
+.claude/skills/debug-issue/SKILL.md
+CLAUDE.md
+CLAUDE.md
+.claude/skills/review-changes/SKILL.md

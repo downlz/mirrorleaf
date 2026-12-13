@@ -35,7 +35,7 @@ jni = "0.22.4"
 libc = "0.2.191"
 ndk-context = "0.1.1"
 rustls-platform-verifier = "0.7.1"
-iroh = "=1.4.1"
+iroh = "=1.5.0"
 # Pre-1.0, so pinned exactly. 0.104.0 was under 7 days old at M2 (ADR-003).
 # n0's mDNS address lookup: finding devices on the same network with no internet (M12).
 iroh-mdns-address-lookup = "=0.6.1"
@@ -43,7 +43,7 @@ iroh-mdns-address-lookup = "=0.6.1"
 windows = { version = "=0.62.2", default-features = false, features = ["std"] }
 windows-future = { version = "=0.3.2", default-features = false, features = ["std"] }
 # Our relay server (M13): the same release as iroh.
-iroh-relay = { version = "=1.4.1", default-features = false, features = ["server", "tls-ring"] }
+iroh-relay = { version = "=1.5.0", default-features = false, features = ["server", "tls-ring"] }
 iroh-blobs = { version = "=0.103.1", default-features = false, features = ["fs-store"] }
 # Iroh's own futures helpers (already in the tree through Iroh), for iroh-blobs' progress streams.
 n0-future = "0.3.2"
